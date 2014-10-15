@@ -30,4 +30,4 @@ In mysql
 ## Getting The Data to Search From
 1. cd into the site's root directory (/var/www/taws/) and run the command 'sudo php middleman.php --update', this will update the the database for you, but it will take a while.
 2. When its done , you can go back to the site and begin searching.
-> dddddd > 
+> dddddd
