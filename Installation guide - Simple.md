@@ -1,3 +1,4 @@
+This is a very simple and quick guide to get Taws up and running
 ## Dependencies
 * A SQL engine ( Mysql, SQLite, Postgresql ) Note: Only mysql is supported right now
 * Sphinx 2.1.9
