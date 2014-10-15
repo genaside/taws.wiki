@@ -28,6 +28,5 @@ In mysql
 2. Open your favorit browser and enete 'http://localhost:4132' in the address bar
 3. you see the site then your almost there, if not then something went wrong.
 ## Getting The Data to Search From
-1. cd into the site's root directory (/var/www/taws/) and run the command 'sudo php middleman.php --update', this will update the the database for you, but it will take a while.
+1. cd into the site's root directory (/var/www/taws/) and run the command `sudo php middleman.php --update`, this will update the the database for you, but it will take a while.
 2. When its done , you can go back to the site and begin searching.
-> dddddd
