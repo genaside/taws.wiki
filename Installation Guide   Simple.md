@@ -1,4 +1,4 @@
-# Don't intstall, there are to many changes being made for this guide to work properly. 
+# Don't intstall, there are too many changes being made for this guide to work properly. 
 ## Introduction
 This is a guide to get Taws up and running with minimal configurations.
 
