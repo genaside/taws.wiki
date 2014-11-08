@@ -5,5 +5,5 @@ Just go [here](http://www.genaside.net/taws/urls_to_crawls.php) and fill out the
 
 ## Warnings
 URLs will fail to crawl if
-* url is blacklisted
-* xpath title and xpath description or incorrect
+* the domain of url is blacklisted.
+* xpath title and xpath description are incorrect.
